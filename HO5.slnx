@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Client/Client.csproj" />
+  <Project Path="HO5.csproj" />
+  <Project Path="Server/EchoServer.csproj" />
+</Solution>
